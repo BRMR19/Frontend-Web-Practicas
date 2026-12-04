@@ -1,0 +1,21 @@
+<header class="barra">
+  <div class="barra__interior">
+    <a class="barra__marca" routerLink="/clases">
+      <img src="/logo.svg" alt="" /> Gimnasio Titanes
+      <span class="barra__etiqueta">Admin</span>
+    </a>
+
+    <!-- routerLink navega sin recargar; routerLinkActive pone la clase al enlace
+         cuya ruta es la actual (el NavLink de React Router). -->
+    <nav class="barra__enlaces">
+      <a class="barra__enlace" routerLink="/clases" routerLinkActive="barra__enlace--activo">Clases</a>
+      <a class="barra__enlace" routerLink="/horarios" routerLinkActive="barra__enlace--activo">Horarios</a>
+      <a class="barra__enlace" routerLink="/miembros" routerLinkActive="barra__enlace--activo">Miembros</a>
+    </nav>
+  </div>
+</header>
+
+<main class="pagina">
+  <!-- El hueco donde el router pinta la página de la URL (el <Outlet /> de React Router). -->
+  <router-outlet />
+</main>
